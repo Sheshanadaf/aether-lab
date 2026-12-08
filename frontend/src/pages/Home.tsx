@@ -130,6 +130,14 @@ export function HomePage() {
           <span className="hero-particle c" />
           <span className="hero-particle d" />
         </div>
+        <aside className="exploring-banner" aria-label="Currently exploring">
+          <img className="exploring-azure" src="/skills/azure.svg" width="52" height="52" alt="" />
+          <div>
+            <span className="exploring-label">Currently Exploring<span className="exploring-dots" aria-hidden="true"><i /><i /><i /></span></span>
+            <strong>Microsoft Azure</strong>
+            <span className="exploring-products">Microsoft Entra ID <span aria-hidden="true">·</span> Microsoft Defender</span>
+          </div>
+        </aside>
         <div className="hero-grid">
           <HeroCloudAnimation stage={stage} reduced={reduced} />
           <div className="hero-copy">
@@ -203,6 +211,36 @@ export function HomePage() {
         </div>
       </section>
 
+      <section className="home-section" id="experience">
+        <p className="kicker section-kicker">Experience</p>
+        <div className="exp-brand">
+          <img className="exp-logo" src="/cloud-solutions-lanka.png" alt="" />
+        </div>
+        <p className="timeline">
+          <strong>Associate Cloud Engineer</strong>
+          <br />
+          Cloud Solutions Lanka · Nov 2026 – Present
+        </p>
+        <p className="exp-copy">
+          I design cloud solutions in Microsoft Azure and help customers choose, purchase, and
+          license Microsoft 365 products. I use Microsoft Entra ID to manage identities and
+          access, and Microsoft Defender to protect servers and endpoints.
+        </p>
+        <div className="exp-brand">
+          <img className="exp-logo" src="/10qbit_logo.png" alt="" />
+        </div>
+        <p className="timeline">
+          <strong>DevOps Engineer Intern</strong>
+          <br />
+          Remote · United Kingdom · Jan 2026 – 12 Jul 2026
+        </p>
+        <p className="exp-copy">
+          I designed AWS serverless solution architectures for delivery work, kept an eye on cloud
+          cost and operational monitoring, and audited the security of those designs — IAM, network
+          paths, and the controls that keep a system honest once it is live.
+        </p>
+      </section>
+
       <section className="home-section" id="skills">
         <div className="skills-layout">
           <p className="kicker section-kicker skills-kicker">Skills</p>
@@ -248,23 +286,6 @@ export function HomePage() {
             </article>
           ))}
         </div>
-      </section>
-
-      <section className="home-section" id="experience">
-        <p className="kicker section-kicker">Experience</p>
-        <div className="exp-brand">
-          <img className="exp-logo" src="/10qbit_logo.png" alt="" />
-        </div>
-        <p className="timeline">
-          <strong>DevOps Engineer Intern</strong>
-          <br />
-          Remote · United Kingdom · Jan 2026 – 12 Jul 2026
-        </p>
-        <p className="exp-copy">
-          I designed AWS serverless solution architectures for delivery work, kept an eye on cloud
-          cost and operational monitoring, and audited the security of those designs — IAM, network
-          paths, and the controls that keep a system honest once it is live.
-        </p>
       </section>
 
       <section className="home-section writing-band" id="writing">

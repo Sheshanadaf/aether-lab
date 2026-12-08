@@ -111,6 +111,62 @@
   isolation: isolate;
 }
 
+.exploring-banner {
+  position: absolute;
+  top: clamp(1rem, 3.5vh, 2.5rem);
+  left: clamp(1.1rem, 3vw, 2.75rem);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  max-width: calc(100% - 2.2rem);
+  padding: .85rem 1.25rem .9rem 1rem;
+  color: #05273d;
+  background: #12cfe8;
+  border: 1px solid #60e7f6;
+  border-radius: 10px;
+  box-shadow: 0 6px 24px #02152540;
+}
+.exploring-azure {
+  flex: none;
+  width: 3.25rem;
+  height: 3.25rem;
+  padding: .55rem;
+  border-radius: .7rem;
+  background: #fff;
+  object-fit: contain;
+}
+.exploring-label {
+  display: flex;
+  align-items: baseline;
+  gap: .12em;
+  font: 700 clamp(1.6rem, 2.4vw, 2.15rem)/1.08 Outfit, var(--font);
+  letter-spacing: -.035em;
+}
+.exploring-dots { display: inline-flex; gap: .1em; }
+.exploring-dots i { width: .12em; height: .12em; border-radius: 50%; background: currentColor; }
+.exploring-banner strong { display: block; margin-top: .28rem; font: 600 1.05rem/1.35 var(--font); }
+.exploring-products { color: #103b50; font-size: .85rem; }
+.exploring-products span { margin-inline: .2rem; }
+@media (prefers-reduced-motion: no-preference) {
+  .exploring-banner { animation: exploring-arrive .65s ease-out both; }
+  .exploring-dots i { animation: exploring-pulse 1.8s ease-in-out infinite; }
+  .exploring-dots i:nth-child(2) { animation-delay: .18s; }
+  .exploring-dots i:nth-child(3) { animation-delay: .36s; }
+  @keyframes exploring-pulse {
+    0%, 45%, 100% { opacity: .5; transform: none; }
+    22% { opacity: 1; transform: translateY(-.12em); }
+  }
+  @keyframes exploring-arrive {
+    from { opacity: 0; transform: translateX(-2.5rem); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+}
+@media (max-width: 1100px), (max-height: 740px) {
+  .hero-bleed:has(.exploring-banner) { grid-template-rows: auto 1fr; row-gap: 1.5rem; }
+  .exploring-banner { position: relative; inset: auto; justify-self: start; max-width: 100%; margin-top: 1rem; }
+}
+
 .hero-aurora {
   pointer-events: none;
   position: absolute;
